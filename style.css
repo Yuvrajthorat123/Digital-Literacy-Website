@@ -1,0 +1,276 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f0f8ff;
+}
+
+header, footer {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #007acc;
+}
+
+ul li {
+    margin: 5px 0;
+}
+
+
+/* ===== General Page Style ===== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+}
+
+/* ===== Navigation Bar ===== */
+nav {
+    background-color: #333;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Header ===== */
+header {
+    background-color: #f4f4f4;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+    color: #222;
+}
+
+header .tagline {
+    font-size: 1.1em;
+    color: #555;
+    font-style: italic;
+    margin-top: 5px;
+}
+
+/* ===== Main Content ===== */
+main {
+    padding: 20px;
+    min-height: 400px;
+}
+
+/* Sections */
+section.intro {
+    margin-bottom: 20px;
+}
+
+section.content h3 {
+    margin-top: 15px;
+    color: #333;
+}
+
+/* Lists inside main */
+ul {
+    padding-left: 20px;
+}
+
+ul li {
+    margin-bottom: 8px;
+}
+
+/* ===== Footer ===== */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 30px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 6px 0;
+    }
+}
+
+
+/* Container to center main content */
+.container {
+    max-width: 1000px;   /* Limits width so it doesn’t stretch too wide */
+    margin: 0 auto;      /* Centers horizontally */
+    padding: 20px;       /* Adds space inside */
+}
+
+
+/* Style for lists with icons */
+ul {
+    list-style: none;        /* removes default bullets */
+    padding-left: 0;
+}
+
+ul li {
+    font-size: 1.1em;        /* slightly larger text */
+    margin-bottom: 10px;     /* space between items */
+    line-height: 1.5;        /* spacing within each item */
+}
+
+/* Add spacing between sections */
+section.intro {
+    margin-bottom: 25px;   /* adds space below the intro section */
+}
+
+section.content {
+    margin-bottom: 25px;   /* adds space below the content section */
+}
+
+ul li span.icon {
+    font-size: 1.4em;   /* makes the icon slightly bigger */
+    margin-right: 8px;  /* adds space between the icon and text */
+    vertical-align: middle; /* aligns icon vertically with text */
+}
+
+header {
+    background-color: #f4f4f4;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 10px 0;
+    font-size: 2.5em;
+    color: #222;
+}
+
+header .tagline {
+    font-size: 1.1em;
+    color: #555;
+    font-style: italic;
+    margin-top: 5px;
+}
+
+header img {
+    display: block;
+    margin: 0 auto 10px auto;
+    max-width: 150px;
+    height: auto;
+    border-radius: 10px;
+}
+
+nav {
+    background-color: #333;      /* dark background */
+    padding: 10px;
+    text-align: center;           /* center the links */
+}
+
+nav a {
+    color: white;                 /* link color */
+    margin: 0 15px;               /* space between links */
+    text-decoration: none;        /* remove underline */
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;   /* underline when hovering */
+}
+
+/* Responsive for small screens */
+@media (max-width: 600px) {
+    nav a {
+        display: block;           /* stack links vertically */
+        margin: 6px 0;
+    }
+}
+
+footer {
+    background-color: #333;   /* dark background */
+    color: white;              /* white text */
+    text-align: center;        /* center text */
+    padding: 15px 0;           /* space inside the footer */
+    margin-top: 30px;          /* space above the footer */
+    font-size: 0.9em;          /* slightly smaller text */
+}
+
+
+main {
+    max-width: 900px;     /* keeps content centered and not too wide */
+    margin: 0 auto;       /* centers content horizontally */
+    padding: 20px;        /* adds space around content */
+}
+
+section {
+    margin-bottom: 30px;  /* space between sections */
+}
+
+h2 {
+    color: #222;
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+h3 {
+    color: #555;
+    font-size: 1.4em;
+    margin-bottom: 8px;
+}
+
+
+p {
+    line-height: 1.6;
+    color: #444;
+}
+
+
+
+ul {
+    list-style-type: none;   /* removes default bullets */
+    padding-left: 0;
+}
+
+ul li span.icon {
+    font-size: 1.4em;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+/* Navigation responsiveness for small screens */
+@media (max-width: 600px) {
+    nav a {
+        display: block;   /* stack links vertically */
+        margin: 6px 0;    /* space between links */
+    }
+}
+
+/* Make images responsive */
+main img {
+    display: block;       /* centers image horizontally */
+    max-width: 100%;      /* image never exceeds container width */
+    height: auto;         /* keeps original aspect ratio */
+    margin: 15px auto;    /* adds spacing above and below image */
+    border-radius: 10px;  /* optional: makes image corners rounded */
+}
+
+
+/* Adjust headings on small screens */
+@media (max-width: 600px) {
+    h2 {
+        font-size: 1.6em;   /* smaller than desktop */
+    }
+    h3 {
+        font-size: 1.2em;   /* smaller than desktop */
+    }
+}
+
